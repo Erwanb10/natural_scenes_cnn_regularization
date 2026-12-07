@@ -26,7 +26,7 @@ Le dataset complet compte environ **24 000 images** :
 ![Exemples d'images par classe](captures/02_exemples_images.png)
 
 ### 3. Resultats du modele et evaluation
-![Resultats du modele matrix](captures/03_resultats_modele_confusion_matrix.png.png)
+![Resultats du modele matrix](captures/03_resultats_modele_confusion_matrix.png)
 ![Resultats du modele curves](captures/03_resultats_modele_curves.png)
 
 ## Structure du depot
